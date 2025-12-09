@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Tambahan</title>
+</head>
+<body>
+
+    <h1 id="judul">haiii mozaa</h1>
+    <h2 id="teks">semangat kuliahnya!</h2>
+
+    <!-- Tombol ganti warna -->
+    <button onclick="gantiWarna()">Ganti Warna</button>
+
+    <br><br>
+
+    <!-- Input warna dipilih user -->
+    <input type="color" id="picker">
+    <button onclick="pakaiWarna()">Pakai Warna Pilihan</button>
+
+<script>
+
+    // daftar warna bergantian
+    let warna = ["red", "green", "blue", "orange", "purple"];
+    let index = 0;
+
+    function gantiWarna() {
+        document.getElementById("teks").style.color = warna[index];
+        index++;
+
+        // kalau sudah sampai akhir ulang dari awal
+        if (index >= warna.length) {
+            index = 0;
+        }
+    }
+
+    function pakaiWarna() {
+        let warnaDipilih = document.getElementById("picker").value;
+
+        // pakai warna dari input color
+        document.getElementById("teks").style.color = warnaDipilih;
+    }
+
+</script>
+
+</body>
+</html>
